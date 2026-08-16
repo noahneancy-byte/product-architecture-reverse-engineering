@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品架构逆向分析"
+  short_description: "基于真实证据输出用户旅程、产品全景架构与Agent设计"
+  default_prompt: "Use $product-architecture-reverse-engineering to inspect this product from real evidence and deliver exactly three polished standalone HTML files: a user journey, a product panorama architecture, and the evidence-selected Agent collaboration workflow or functional-equivalent single-Agent system prompt."
